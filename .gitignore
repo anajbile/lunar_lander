@@ -1,0 +1,35 @@
+# --- Course materials (local reference only, not shared) ---
+*.pdf
+*.docx
+Final_Project_Outline_Feedback_from_Professor.txt
+
+# --- Results write-up and artifacts (kept local) ---
+RESULTS.md
+results/
+
+# --- Python venv (this directory was created with `python -m venv .`) ---
+bin/
+include/
+lib/
+lib64/
+share/
+pyvenv.cfg
+
+# --- Python bytecode / caches ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# --- OS ---
+.DS_Store
+Thumbs.db
+
+# --- Editor ---
+.vscode/
+.idea/
+*.swp
+.claude/
